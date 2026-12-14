@@ -42,7 +42,7 @@ spec:
     spec:
       containers:
       - name: shipping
-        image: durgaprasad1984/shipping:1.0.0
+        image: joindevops/shipping:1.0.0
         envFrom:
         - configMapRef:
             name: shipping
